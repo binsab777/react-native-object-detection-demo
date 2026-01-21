@@ -1,0 +1,7 @@
+D:\react-native\Demo\android\app\.cxx\Debug\1w6o4g6f\x86_64\codegen_app_build\CMakeFiles\react_codegen_AppSpec.dir\AppSpec-generated.cpp.o
+D:\react-native\Demo\android\app\.cxx\Debug\1w6o4g6f\x86_64\codegen_app_build\CMakeFiles\react_codegen_AppSpec.dir\react\renderer\components\AppSpec\AppSpecJSI-generated.cpp.o
+D:\react-native\Demo\android\app\.cxx\Debug\1w6o4g6f\x86_64\codegen_app_build\CMakeFiles\react_codegen_AppSpec.dir\react\renderer\components\AppSpec\ComponentDescriptors.cpp.o
+D:\react-native\Demo\android\app\.cxx\Debug\1w6o4g6f\x86_64\codegen_app_build\CMakeFiles\react_codegen_AppSpec.dir\react\renderer\components\AppSpec\EventEmitters.cpp.o
+D:\react-native\Demo\android\app\.cxx\Debug\1w6o4g6f\x86_64\codegen_app_build\CMakeFiles\react_codegen_AppSpec.dir\react\renderer\components\AppSpec\Props.cpp.o
+D:\react-native\Demo\android\app\.cxx\Debug\1w6o4g6f\x86_64\codegen_app_build\CMakeFiles\react_codegen_AppSpec.dir\react\renderer\components\AppSpec\ShadowNodes.cpp.o
+D:\react-native\Demo\android\app\.cxx\Debug\1w6o4g6f\x86_64\codegen_app_build\CMakeFiles\react_codegen_AppSpec.dir\react\renderer\components\AppSpec\States.cpp.o

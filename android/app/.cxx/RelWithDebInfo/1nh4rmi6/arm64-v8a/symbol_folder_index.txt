@@ -1,0 +1,1 @@
+/Users/transformhub/Downloads/mycam/Demo/android/app/build/intermediates/cxx/RelWithDebInfo/1nh4rmi6/obj/arm64-v8a

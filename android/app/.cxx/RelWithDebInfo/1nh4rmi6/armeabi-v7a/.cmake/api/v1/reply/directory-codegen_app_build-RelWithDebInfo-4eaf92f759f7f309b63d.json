@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "codegen_app_build",
+		"source" : "/Users/transformhub/Downloads/mycam/Demo/android/app/build/generated/source/codegen/jni"
+	}
+}

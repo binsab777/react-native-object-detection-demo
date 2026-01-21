@@ -1,0 +1,37 @@
+{
+  "buildFiles": [
+    "/Users/transformhub/Downloads/mycam/Demo/android/app/build/generated/source/codegen/jni/CMakeLists.txt",
+    "/Users/transformhub/Downloads/mycam/Demo/node_modules/react-native/ReactAndroid/cmake-utils/default-app-setup/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/transformhub/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/Debug/47474636/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/transformhub/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/Debug/47474636/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "appmodules::@6890427a1f51a3e7e1df": {
+      "artifactName": "appmodules",
+      "abi": "x86",
+      "output": "/Users/transformhub/Downloads/mycam/Demo/android/app/build/intermediates/cxx/Debug/47474636/obj/x86/libappmodules.so",
+      "runtimeFiles": [
+        "/Users/transformhub/.gradle/caches/8.14.3/transforms/48f32c88ab848eeaa4d6425b771aa34b/transformed/fbjni-0.7.0/prefab/modules/fbjni/libs/android.x86/libfbjni.so",
+        "/Users/transformhub/.gradle/caches/8.14.3/transforms/5e3de19cdc6bd36e24739a92b8cabbb2/transformed/react-android-0.81.4-debug/prefab/modules/jsi/libs/android.x86/libjsi.so",
+        "/Users/transformhub/.gradle/caches/8.14.3/transforms/5e3de19cdc6bd36e24739a92b8cabbb2/transformed/react-android-0.81.4-debug/prefab/modules/reactnative/libs/android.x86/libreactnative.so"
+      ]
+    },
+    "react_codegen_AppSpec::@d7e081e776fcf37281b1": {
+      "artifactName": "react_codegen_AppSpec",
+      "abi": "x86",
+      "runtimeFiles": []
+    }
+  }
+}

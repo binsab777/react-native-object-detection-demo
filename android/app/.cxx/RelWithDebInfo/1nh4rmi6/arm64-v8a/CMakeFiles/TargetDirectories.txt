@@ -1,0 +1,9 @@
+/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/arm64-v8a/CMakeFiles/appmodules.dir
+/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/arm64-v8a/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
+/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/arm64-v8a/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
+/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/arm64-v8a/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir
+/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/arm64-v8a/codegen_app_build/CMakeFiles/react_codegen_AppSpec.dir
+/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/arm64-v8a/codegen_app_build/CMakeFiles/edit_cache.dir
+/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/arm64-v8a/codegen_app_build/CMakeFiles/rebuild_cache.dir

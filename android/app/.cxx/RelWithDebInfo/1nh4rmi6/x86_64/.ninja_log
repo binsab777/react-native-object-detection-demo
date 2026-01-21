@@ -1,0 +1,26 @@
+# ninja log v5
+1	16	0	/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/x86_64/CMakeFiles/cmake.verify_globs	8f1ba29e0daf3b51
+5	3882	1757928284485783088	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/transformhub/Downloads/mycam/Demo/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/States.cpp.o	fbb23e8cde9590c0
+3	4534	1757928285142168947	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/transformhub/Downloads/mycam/Demo/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o	55de9fa59257fac5
+7	5000	1757928285632062380	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/transformhub/Downloads/mycam/Demo/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/safeareacontextJSI-generated.cpp.o	eb8e7da55b23e8a4
+1	5571	1757928286163665594	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/transformhub/Downloads/mycam/Demo/node_modules/react-native-safe-area-context/common/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewState.cpp.o	abbd1e6afad219dd
+5	6027	1757928286637644450	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/transformhub/Downloads/mycam/Demo/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/ShadowNodes.cpp.o	997e5a0151230d6
+0	6306	1757928286969186928	CMakeFiles/appmodules.dir/OnLoad.cpp.o	2b4e1ed4142460de
+4	6421	1757928287083963449	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/transformhub/Downloads/mycam/Demo/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o	fc79c1cce89d3301
+2	6941	1757928287610960006	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/transformhub/Downloads/mycam/Demo/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o	c2238187ef9e3dc1
+1	7191	1757928287852689192	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/transformhub/Downloads/mycam/Demo/node_modules/react-native-safe-area-context/common/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o	7f8e41caefd68bbe
+1	8323	1757928288990948343	CMakeFiles/appmodules.dir/Users/transformhub/Downloads/mycam/Demo/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	a29381c5189ae1cb
+4535	9084	1757928289753865380	codegen_app_build/CMakeFiles/react_codegen_AppSpec.dir/AppSpec-generated.cpp.o	5a294434412c7b95
+3889	9245	1757928289922957856	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/Users/transformhub/Downloads/mycam/Demo/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o	87ed0a6a0581a516
+6027	9390	1757928290069449449	codegen_app_build/CMakeFiles/react_codegen_AppSpec.dir/react/renderer/components/AppSpec/EventEmitters.cpp.o	6d46e21e922899ee
+5572	9405	1757928290080460503	codegen_app_build/CMakeFiles/react_codegen_AppSpec.dir/react/renderer/components/AppSpec/AppSpecJSI-generated.cpp.o	2c061ce35d421032
+9245	9446	1757928290132826056	/Users/transformhub/Downloads/mycam/Demo/android/app/build/intermediates/cxx/RelWithDebInfo/1nh4rmi6/obj/x86_64/libreact_codegen_safeareacontext.so	8db70a2b9a058b51
+6941	9681	1757928290361764198	codegen_app_build/CMakeFiles/react_codegen_AppSpec.dir/react/renderer/components/AppSpec/States.cpp.o	25cc1f782a2c38c8
+6306	10127	1757928290808196943	codegen_app_build/CMakeFiles/react_codegen_AppSpec.dir/react/renderer/components/AppSpec/Props.cpp.o	5bfb9e7050e4bf4b
+6422	10145	1757928290828309314	codegen_app_build/CMakeFiles/react_codegen_AppSpec.dir/react/renderer/components/AppSpec/ShadowNodes.cpp.o	e013dfbd3c0194c1
+5000	10172	1757928290852084369	codegen_app_build/CMakeFiles/react_codegen_AppSpec.dir/react/renderer/components/AppSpec/ComponentDescriptors.cpp.o	8657f035039feffb
+10172	10267	1757928290956994886	/Users/transformhub/Downloads/mycam/Demo/android/app/build/intermediates/cxx/RelWithDebInfo/1nh4rmi6/obj/x86_64/libappmodules.so	4d4f1eae3b914f86
+2	101	0	/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/x86_64/CMakeFiles/cmake.verify_globs	8f1ba29e0daf3b51
+1	69	0	/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/x86_64/CMakeFiles/cmake.verify_globs	8f1ba29e0daf3b51
+1	25	0	/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/x86_64/CMakeFiles/cmake.verify_globs	8f1ba29e0daf3b51
+1	16	0	/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/x86_64/CMakeFiles/cmake.verify_globs	8f1ba29e0daf3b51

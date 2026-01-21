@@ -1,0 +1,4 @@
+/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+/Users/transformhub/Downloads/mycam/Demo/android/app/.cxx/RelWithDebInfo/1nh4rmi6/armeabi-v7a/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir
